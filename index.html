@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4ead6" />
+  <title>The Monkey King and the River | Little Jataka Worlds</title>
+  <link rel="stylesheet" href="src/css/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Little Jataka Worlds home"><span class="brand-mark">✦</span> LITTLE JATAKA WORLDS</a>
+      <span class="edition">A tiny interactive story · 01</span>
+    </header>
+
+    <section class="intro" id="top">
+      <div class="eyebrow"><span></span> A STORY ABOUT COURAGE & CARE</div>
+      <h1>The Monkey King<br /><em>and the river</em></h1>
+      <p class="lede">A young explorer’s retelling inspired by the Mahākapi Jātaka. Look around the forest, meet its friends, and see what happens when a leader puts others first.</p>
+      <div class="story-meta"><span>☼ &nbsp; 4 min</span><span>◉ &nbsp; Explore in 3D</span><span>♡ &nbsp; Ages 5–9</span></div>
+    </section>
+
+    <section class="experience" aria-label="Interactive forest story">
+      <div class="scene-wrap">
+        <div class="scene" id="scene" aria-label="A forest beside a river with a monkey king and mango tree">
+          <div class="sky"></div><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+          <div class="far-hill hill-a"></div><div class="far-hill hill-b"></div>
+          <div class="river"><span class="ripple r1"></span><span class="ripple r2"></span><span class="ripple r3"></span></div>
+          <div class="island"></div>
+          <div class="tree tree-left"><i></i><i></i><i></i><b></b></div>
+          <div class="tree tree-right"><i></i><i></i><i></i><b></b></div>
+          <div class="mango-tree"><div class="trunk"></div><div class="canopy"></div><span class="fruit f1"></span><span class="fruit f2"></span><span class="fruit f3"></span><span class="fruit f4"></span></div>
+          <button class="creature monkey" data-story="monkey" aria-label="Meet the Monkey King"><span class="tail"></span><span class="head">◕</span><span class="body"></span><span class="arm"></span><span class="label">Monkey King</span></button>
+          <button class="creature deer" data-story="friends" aria-label="Meet the forest friends"><span class="deer-head">•</span><span class="deer-body"></span><span class="label">Forest friends</span></button>
+          <button class="hotspot mango-hot" data-story="mango" aria-label="Look at the mango tree">✦<span class="label">The mango tree</span></button>
+          <div class="scene-caption">THE FOREST BY THE RIVER <span>DRAG TO LOOK AROUND</span></div>
+          <div class="depth-hint" aria-hidden="true">↗</div>
+        </div>
+        <div class="scene-controls"><span><span class="dot"></span> A LITTLE WORLD TO EXPLORE</span><button id="resetView" type="button">↻ &nbsp; Reset view</button></div>
+      </div>
+      <aside class="story-card" aria-live="polite">
+        <div class="card-kicker"><span id="chapterNo">01</span><span>THE STORY</span></div>
+        <h2 id="storyTitle">A mango<br />in the river</h2>
+        <p id="storyText">Long ago, a troop of monkeys lived in a mango tree beside a wide river. Their king reminded everyone: leave no fruit behind, or it may drift downstream.</p>
+        <div class="story-progress"><span id="progressBar"></span></div>
+        <div class="story-nav"><button id="prev" aria-label="Previous story part">←</button><span id="stepLabel">1 / 3</span><button id="next" aria-label="Next story part">→</button></div>
+        <p class="hint">Try selecting a glowing friend in the scene.</p>
+      </aside>
+    </section>
+
+    <section class="takeaway"><div class="takeaway-icon">✿</div><div><span>THE HEART OF THE STORY</span><p>“A caring leader looks after the whole troop.”</p></div><span class="leaf">☘</span></section>
+    <footer><span>Little Jataka Worlds</span><span>Made for curious little minds · Story adaptation for learning</span><a href="README.md">About this project ↗</a></footer>
+  </main>
+  <script src="src/js/app.js"></script>
+</body>
+</html>
